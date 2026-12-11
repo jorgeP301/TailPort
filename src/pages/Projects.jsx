@@ -1,16 +1,17 @@
 import React from "react";
 import Carousel from "../components/Carousel.jsx";
 import CardDisplay from "../components/CardDisplay.jsx";
+import babie from "../assets/babie.jpg";
 
 function Projects() {
 
 
 
     const cards = [
-        { id: 1, front: "f1", back: "b1", image: "/src/assets/babie.jpg" },
-        { id: 2, front: "f2", back: "b2", image: "/src/assets/babie.jpg" },
-        { id: 3, front: "f3", back: "b3", image: "/src/assets/babie.jpg" },
-        { id: 4, front: "f4", back: "b4", image: "/src/assets/babie.jpg" },
+        { id: 1, front: "f1", back: "b1", image: babie },
+        { id: 2, front: "f2", back: "b2", image: babie },
+        { id: 3, front: "f3", back: "b3", image: babie },
+        { id: 4, front: "f4", back: "b4", image: babie },
     ];
     return (
         <div className="flex flex-col items-center gap-y-6 font-jost pb-10 pt-10">
