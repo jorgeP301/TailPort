@@ -5,7 +5,7 @@ import CardDisplay from "../components/CardDisplay";
 function About() {
 
     return (
-        <div className='flex flex-1 shrink-1 flex-col font-jost pb-5 pt-5 h-[calc(100dvh-1rem)] gap-4 border border-dashed border-white'>
+        <div className='flex flex-1 shrink-1 flex-col font-jost pb-5 pt-5 h-[calc(100dvh-2rem)] gap-4 border border-dashed border-white'>
             <div className='p-2 h-fit'>
                 <h1 className="text-[3.2em]">Jorge Patino</h1>
                 <h2>Software Engineer, Aspiring jack of all trades</h2>
